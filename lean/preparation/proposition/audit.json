@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The four choices of the two deletion flags include the double deletion and the full graph.",
+      "clause": "source-claim",
+      "conclusion": "The target asks for the sparse half of the blow-up graph, with the same floor and induced edge cap.",
+      "definitions": "The three color borders follow the inequalities in section two. Cross-cycle colors differ, and the two centers attach to their own sides.",
+      "dependencies": "Lemmas five point one to five point three cover the large-index, full pentagonal border and double-deletion cases.",
+      "hypotheses": "The class map is onto the retained vertices, avoids deleted vertices and gives exact adjacency. Every graph vertex meets the strict degree bound.",
+      "nonvacuity": "The exact adjacency biconditional allows positive class sizes such as one vertex per retained class.",
+      "quantifiers": "The index is at least two, and both deletion choices and every vertex-to-class map are quantified.",
+      "scope_and_credit": "This is the Vega theorem of the paper. The later question drops the minimum degree and allows general homomorphisms.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e71b1df08ef1ecdde728816cf98f867c1f8caf4959abd704dd32e0bf785bf7d8",
+  "repository": "lean4human/L4H-20261212-210252-2F5F-SparseHalvesInDenseVegaBlowups",
+  "reviewer_operation": "site-review-Y_NWlHCn704uAHWUh6_o1ZD6REw_XWk4wvAgdclsPNs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed edition location, frozen manuscript and exact Lean target were independently compared. Both byte digests and the actual clause strings match. The target asks for the sparse half of the blow-up graph, with the same floor and induced edge cap. This is the Vega theorem of the paper. The later question drops the minimum degree and allows general homomorphisms. The source location is Section 1, page 1, Theorem 1.2. The class map is onto the retained vertices, avoids deleted vertices and gives exact adjacency. Every graph vertex meets the strict degree bound.",
+  "source_digest": "233e9dc326088e76268b582854ac5ff125d17c782f4f2b885d8a08668a4b8ef6",
+  "target_id": "proposition"
+}
